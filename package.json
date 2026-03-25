@@ -1,0 +1,12 @@
+{
+  "name": "emergency-financial-trigger-system",
+  "version": "1.0.0",
+  "description": "Context-Aware Emergency Financial Trigger System",
+  "scripts": {
+    "start": "npx concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\"",
+    "install:all": "npm --prefix backend install && npm --prefix frontend install"
+  },
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
